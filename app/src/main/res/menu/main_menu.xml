@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_categories"
+        android:title="Categories"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/cat_straight"
+                android:title="Straight" />
+            <item
+                android:id="@+id/cat_gay"
+                android:title="Gay" />
+            <item
+                android:id="@+id/cat_lesbian"
+                android:title="Lesbian" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_profile"
+        android:title="Profile"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="Settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Logout"
+        app:showAsAction="never" />
+</menu>
